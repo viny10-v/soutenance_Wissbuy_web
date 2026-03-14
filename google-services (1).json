@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "485679490427",
+    "project_id": "wissproject-e9271",
+    "storage_bucket": "wissproject-e9271.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:485679490427:android:b1aabf77c2aeb7b562c9de",
+        "android_client_info": {
+          "package_name": "com.example.wiss_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAG0AFnZkCkWSuiMeVlDJ3kYoXwgzsU6wU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
